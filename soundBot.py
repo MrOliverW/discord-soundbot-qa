@@ -1,9 +1,8 @@
+import asyncio
 import os
+
 import discord
 from discord.ext import commands
-import asyncio
-import ctypes  # Often needed for voice on Windows
-import nacl    # Required for voice support
 from dotenv import load_dotenv
 
 load_dotenv()
@@ -131,7 +130,7 @@ soundboard_mapping = {
     #Starship Troopers
     'everyone fights': "soundboards/Everyone Fights LOUD Soundboard.mp3",
     '1 rule': "soundboards/Everyone Fights Best SoundBoard.mp3",
-    'Jean rasczak':"soundboards/Everyone Fights Best SoundBoard.mp3",
+    'jean rasczak':"soundboards/Everyone Fights Best SoundBoard.mp3",
     'rasczak':"soundboards/Everyone Fights LOUD Soundboard.mp3",
     'offensive':"soundboards/StarshipTroopers1.mp3",
     'bug':"soundboards/StarshipTroopers1.mp3",
@@ -324,7 +323,7 @@ soundboard_mapping = {
     'you a jerk':"soundboards/ajerkmp3.MP3",
     'ajerk':"soundboards/ajerkmp3.MP3",
     'youajerk':"soundboards/ajerkmp3.MP3",
-    'i know':"s`oundboards/ajerkmp3.MP3",
+    'i know':"soundboards/ajerkmp3.MP3",
     'iknow':"soundboards/ajerkmp3.MP3",
     'the only chance':"soundboards/onlychanceigotwithyou.MP3",
     'theonlychance':"soundboards/onlychanceigotwithyou.MP3",
@@ -608,7 +607,7 @@ soundboard_mapping = {
     'i will not long':"soundboards/ishouldstop.mp3",
     'oliverbreech1':"soundboards/ishouldstop.mp3",
     'oliver breech 1':"soundboards/ishouldstop.mp3",
-    'Iamthecaptain':"soundboards/iamthecaptainnow.mp3",
+    'iamthecaptain':"soundboards/iamthecaptainnow.mp3",
     'captain':"soundboards/iamthecaptainnow.mp3",
     'captain2':"soundboards/iamthecaptain.ogg",
     'i am the captain':"soundboards/iamthecaptainnow.mp3",
@@ -1142,7 +1141,6 @@ soundboard_mapping = {
     #More
     'starvin':"soundboards/That Brotha Starvin.mp3",
     'thatbrotha':"soundboards/That Brotha Starvin.mp3",
-    'TJ':"soundboards/You in Trouble TJ.mp3",
     'tj':"soundboards/You in Trouble TJ.mp3",
     'rapvideo':"soundboards/RapVideo.mp3",
     'yourlife':"soundboards/rap video.mp3",
@@ -1280,17 +1278,17 @@ soundboard_mapping = {
     'hurtmyself':"soundboards/ihurtmyselftoday.mp3",
     'i hurt':"soundboards/ihurtmyselftoday.mp3",
     'ihurt':"soundboards/ihurtmyselftoday.mp3",
-    'Victory':"soundboards/Victory.mp3",
+    'victory':"soundboards/Victory.mp3",
     'win2':"soundboards/Victory.mp3",
     'foolmeonce':"soundboards/foolmeonce.mp3",
-    'GB':"soundboards/foolmeonce.mp3",
-    'Bush':"soundboards/foolmeonce.mp3",
-    'Bush1':"soundboards/foolmeonce.mp3",
+    'gb':"soundboards/foolmeonce.mp3",
+    'bush':"soundboards/foolmeonce.mp3",
+    'bush1':"soundboards/foolmeonce.mp3",
     'fool':"soundboards/foolmeonce.mp3",
     'fool me':"soundboards/foolmeonce.mp3",
     'foolme':"soundboards/foolmeonce.mp3",
     'giggity':"soundboards/giggity.mp3",
-    'Quagmire1':"soundboards/giggity.mp3",
+    'quagmire1':"soundboards/giggity.mp3",
     'good':"soundboards/fggoodgood.mp3",
     'tjcounter2':"soundboards/familyguysanfrancisco.mp3",
     'sf':"soundboards/familyguysanfrancisco.mp3",
@@ -1436,24 +1434,23 @@ soundboard_mapping = {
     'cut':"soundboards/cutyou.mp3",
     'leroy':"soundboards/LEEROYJENKINS.mp3",
     'leeroy':"soundboards/LEEROYJENKINS.mp3",
-    'LeeroyJenkins':"soundboards/LEEROYJENKINS.mp3",
-    'LeroyJenkins':"soundboards/LEEROYJENKINS.mp3",
+    'leeroyjenkins':"soundboards/LEEROYJENKINS.mp3",
+    'leroyjenkins':"soundboards/LEEROYJENKINS.mp3",
     'leroy jenkins':"soundboards/LEEROYJENKINS.mp3",
-    'leroyJenkins':"soundboards/LEEROYJENKINS.mp3",
     'jenkinns':"soundboards/LEEROYJENKINS.mp3",
     '66':"soundboards/Order66.mp3",
     'order66':"soundboards/Order66.mp3",
     'order 66':"soundboards/Order66.mp3",
     'deep':"soundboards/Notthatdeep.mp3",
-    'Not deep':"soundboards/Notthatdeep.mp3",
-    'Notdeep':"soundboards/Notthatdeep.mp3",
+    'not deep':"soundboards/Notthatdeep.mp3",
+    'notdeep':"soundboards/Notthatdeep.mp3",
     'not that deep':"soundboards/Notthatdeep.mp3",
-    'Notthatdeep':"soundboards/Notthatdeep.mp3",
+    'notthatdeep':"soundboards/Notthatdeep.mp3",
     'awo':"soundboards/armswideopenshort.mp3",
     'arms':"soundboards/armswideopenshort.mp3",
     'open':"soundboards/armswideopenshort.mp3",
-    'Wideopen':"soundboards/ArmsWideOpen.mp3",
-    'Wide open':"soundboards/ArmsWideOpen.mp3",
+    'wideopen':"soundboards/ArmsWideOpen.mp3",
+    'wide open':"soundboards/ArmsWideOpen.mp3",
     'armswideopen':"soundboards/ArmsWideOpen.mp3",
     'arms wide open':"soundboards/ArmsWideOpen.mp3",
     'with arms wide open':"soundboards/ArmsWideOpen.mp3",
@@ -1464,7 +1461,6 @@ soundboard_mapping = {
     'gimlilaugh':"soundboards/gimlilaugh.mp3",
     'gimli':"soundboards/gimlilaugh.mp3",
     'chuckle':"soundboards/gimlilaugh.mp3",
-    'gimli':"soundboards/gimlilaugh.mp3",
     'minesofmoria':"soundboards/minesofmoria.mp3",
     'mines of moria':"soundboards/minesofmoria.mp3",
     'moria':"soundboards/minesofmoria.mp3",
@@ -1780,7 +1776,6 @@ soundboard_mapping = {
 
     #Dodgeball (movie)
     'bleed':"soundboards/dbblood.mp3",
-    'bs2':"soundboards/dbblood.mp3",
     'dodgeball':"soundboards/dbblood.mp3",
     'dodgeball 1':"soundboards/dbuseful.mp3",
     'dodgeball1':"soundboards/dbuseful.mp3",
@@ -1792,10 +1787,10 @@ soundboard_mapping = {
     'cfl':"soundboards/dbuseful.mp3",
     'useful':"soundboards/dbuseful.mp3",
     'patches':"soundboards/dbuseful.mp3",
-    'huntercounter':"soundboards/dbusefu    l.mp3",
+    'huntercounter':"soundboards/dbuseful.mp3",
     'hunter counter':"soundboards/dbuseful.mp3",
     'huntercounter1':"soundboards/dbuseful.mp3",
-    'huntercounter 1':"soundboarseds/dbuseful.mp3",
+    'huntercounter 1':"soundboards/dbuseful.mp3",
     'huntercounter2':"soundboards/dbisitnecessary.mp3",
     'huntercounter 2':"soundboards/dbisitnecessary.mp3",
     'huntercounter3':"soundboards/drwho.mp3",
@@ -1811,8 +1806,6 @@ soundboard_mapping = {
     'db 2':"soundboards/dbisitnecessary.mp3",
     'db3':"soundboards/dbknowledge.mp3",
     'db 3':"soundboards/dbknowledge.mp3",
-    'db4':"soundboards/.mp3",
-    'db 4':"soundboards/.mp3",
     'knowledge':"soundboards/dbknowledge.mp3",
 
 
@@ -2015,7 +2008,7 @@ soundboard_mapping = {
 
     #Call of Duty
     'muppet':"soundboards/codMuppet.mp3",
-    'price1':"sound`boards/codMuppet.mp3",
+    'price1':"soundboards/codMuppet.mp3",
     'howdid':"soundboards/codMuppet.mp3",
     'how did':"soundboards/codMuppet.mp3",
     'price 1':"soundboards/codMuppet.mp3",
@@ -2292,7 +2285,6 @@ soundboard_mapping = {
     'obirthday':"soundboards/oliverbirthday.ogg",
     'o birthday':"soundboards/oliverbirthday.ogg",
     'future':"soundboards/oliverbirthday.ogg",
-    'oliverbirthday':"soundboards/oliverbirthday.ogg",
     'og full':"soundboards/oliverbirthday.ogg",
     'ogfull':"soundboards/oliverbirthday.ogg",
     'chevy2':"soundboards/oliverbirthday.ogg",
@@ -2314,7 +2306,6 @@ soundboard_mapping = {
     'dirtysoda':"soundboards/ograp2.1.ogg",
     'mind blown':"soundboards/ograp2.1.ogg",
     'mindblown':"soundboards/ograp2.1.ogg",
-    'dirtysoda':"soundboards/ograp2.1.ogg",
     'ograp3':"soundboards/ograp3.ogg",
     'og 3':"soundboards/ograp3.ogg",
     'og3':"soundboards/ograp3.ogg",
@@ -2326,7 +2317,6 @@ soundboard_mapping = {
     'grandrapids':"soundboards/ograp3.ogg",
     'grandrapid':"soundboards/ograp3.ogg",
     'grand rapid':"soundboards/ograp3.ogg",
-    'gasit':"soundboards/ograp3.ogg",
     'ograp4':"soundboards/ograp4.ogg",
     'rap4':"soundboards/ograp4.ogg",
     'rap 4':"soundboards/ograp4.ogg",
@@ -2353,16 +2343,15 @@ soundboard_mapping = {
     'oohbaby':"soundboards/babyiloveyourway.ogg",
     'ohbaby':"soundboards/babyiloveyourway.ogg",
     'oh baby':"soundboards/babyiloveyourway.ogg",
-    'ohbaby':"soundboards/babyiloveyourway.ogg",
     'oobaby':"soundboards/babyiloveyourway.ogg",
     'oo baby':"soundboards/babyiloveyourway.ogg",
     'i love your way':"soundboards/babyiloveyourway.ogg",
     'iloveyourway':"soundboards/babyiloveyourway.ogg",
     'your way':"soundboards/babyiloveyourway.ogg",
     'yourway':"soundboards/babyiloveyourway.ogg",
-    'Frampton':"soundboards/babyiloveyourway.ogg",
-    'Peter Frampton':"soundboards/babyiloveyourway.ogg",
-    'PeterFrampton':"soundboards/babyiloveyourway.ogg",
+    'frampton':"soundboards/babyiloveyourway.ogg",
+    'peter frampton':"soundboards/babyiloveyourway.ogg",
+    'peterframpton':"soundboards/babyiloveyourway.ogg",
     'love your way':"soundboards/babyiloveyourway.ogg",
     'loveyourway':"soundboards/babyiloveyourway.ogg",
     'dresser':"soundboards/DresserYung Bans.mp3",    
@@ -2372,7 +2361,6 @@ soundboard_mapping = {
     'oliverbreech2':"soundboards/DresserYung Bans.mp3",    
     'oliverbreech 2':"soundboards/DresserYung Bans.mp3",    
     'oliver breech 2':"soundboards/DresserYung Bans.mp3",    
-    'breech2':"soundboards/DresserYung Bans.mp3",    
     'birdlong':"soundboards/birdlong.mp3",    
     'bird long':"soundboards/birdlong.mp3",    
     'babalong':"soundboards/babalong.mp3",    
@@ -2384,7 +2372,7 @@ soundboard_mapping = {
     'furtherdadad':"soundboards/further.mp3",    
     'blackcoffee':"soundboards/blackcoffee.mp3",
     'who3':"soundboards/who3.mp3",
-    'Happiestyear':"soundboards/Happiestyear.mp3",
+    'happiestyear':"soundboards/Happiestyear.mp3",
     'happiest':"soundboards/Happiestyear.mp3",
     'year':"soundboards/Happiestyear.mp3",
     'orbitalnapalm':"soundboards/Happiestyear.mp3",
@@ -2437,7 +2425,6 @@ soundboard_mapping = {
     'lottery':"soundboards/thisisamonsteregglottery.mp3",
     'eggs':"soundboards/thisisamonsteregglottery.mp3",
     'ymhero':"soundboards/ymhero.mp3",
-    'ymhero':"soundboards/ymhero.mp3",
     'yeah':"soundboards/yeah tpayne.mp3",
     'yeahh':"soundboards/yeah tpayne.mp3",
     'cantbelieveit':"soundboards/twayne cantbelieveit.mp3",
@@ -2454,10 +2441,10 @@ soundboard_mapping = {
     'scat 2':"soundboards/scat2 scatting FreshPrince.mp3",
     'scatting2':"soundboards/scat2 scatting FreshPrince.mp3",
     'scatting 2':"soundboards/scat2 scatting FreshPrince.mp3",
-    'Uncle Phil2':"soundboards/scat2 scatting FreshPrince.mp3",
-    'UnclePhil2':"soundboards/scat2 scatting FreshPrince.mp3",
-    'Uncle Phil 2':"soundboards/scat2 scatting FreshPrince.mp3",
-    'UnclePhil 2':"soundboards/scat2 scatting FreshPrince.mp3",
+    'uncle phil2':"soundboards/scat2 scatting FreshPrince.mp3",
+    'unclephil2':"soundboards/scat2 scatting FreshPrince.mp3",
+    'uncle phil 2':"soundboards/scat2 scatting FreshPrince.mp3",
+    'unclephil 2':"soundboards/scat2 scatting FreshPrince.mp3",
     'scatfull':"soundboards/scatfull.mp3",
     'scat long':"soundboards/scatfull.mp3",
     'scatlong':"soundboards/scatfull.mp3",
@@ -2470,11 +2457,10 @@ soundboard_mapping = {
     'scat 3':"soundboards/scat3 latewhole.mp3",
     'scatting 3':"soundboards/scat3 latewhole.mp3",
     'scatting3':"soundboards/scat3 latewhole.mp3",
-    'Uncle Phil 3':"soundboards/scat3 latewhole.mp3",
-    'Uncle Phil3':"soundboards/scat3 latewhole.mp3",
-    'UnclePhil3':"soundboards/scat3 latewhole.mp3",
-    'UnclePhil 3':"soundboards/scat3 latewhole.mp3",
-    'UnclePhil3':"soundboards/scat3 latewhole.mp3",
+    'uncle phil 3':"soundboards/scat3 latewhole.mp3",
+    'uncle phil3':"soundboards/scat3 latewhole.mp3",
+    'unclephil3':"soundboards/scat3 latewhole.mp3",
+    'unclephil 3':"soundboards/scat3 latewhole.mp3",
     'scat':"soundboards/scat4 short.mp3",
     'scatshort':"soundboards/scat4 short.mp3",
     'scat short':"soundboards/scat4 short.mp3",
@@ -2482,8 +2468,6 @@ soundboard_mapping = {
     'scattingshort':"soundboards/scat4 short.mp3",
     'scat1':"soundboards/scat4 short.mp3",
     'scat 1':"soundboards/scat4 short.mp3",
-    'scat short':"soundboards/scat4 short.mp3",
-    'scatshort':"soundboards/scat4 short.mp3",
     'scatting':"soundboards/scat4 short.mp3",
     'unclephil':"soundboards/scat4 short.mp3",
     'uncle phil':"soundboards/scat4 short.mp3",
@@ -2527,7 +2511,6 @@ soundboard_mapping = {
     'closingtime':"soundboards/closingtime.mp3",
     'iwontletyou':"soundboards/iwontletyou-muse.mp3",
     'wont let you':"soundboards/iwontletyou-muse.mp3",
-    'iwontletyou':"soundboards/iwontletyou-muse.mp3",
     'wly':"soundboards/iwontletyou-muse.mp3",
     'thermocheck':"soundboards/Demolition Man Because I Did A Thermo Check.mp3",
     'thermo check':"soundboards/Demolition Man Because I Did A Thermo Check.mp3",
@@ -2543,7 +2526,6 @@ soundboard_mapping = {
     'lt.columbo':"soundboards/columbo-one-more-thing-just-take-a-second.mp3",
     'lt columbo':"soundboards/columbo-one-more-thing-just-take-a-second.mp3",
     'lt. columbo':"soundboards/columbo-one-more-thing-just-take-a-second.mp3",
-    'lt.columbo':"soundboards/columbo-one-more-thing-just-take-a-second.mp3",
     '1mt':"soundboards/columbo-one-more-thing-just-take-a-second.mp3",
     'meowmix':"soundboards/meowmix.mp3",
     'meow mix':"soundboards/meowmix.mp3",
@@ -2598,9 +2580,7 @@ soundboard_mapping = {
     '1 gun':"soundboards/lost 1 gun 1 bullet.lost soundboards.ogg",
     '1bullet':"soundboards/lost 1 gun 1 bullet.lost soundboards.ogg",
     '1 bullet':"soundboards/lost 1 gun 1 bullet.lost soundboards.ogg",
-    'lost':"soundboards/lost 1 gun 1 bullet.lost soundboards.ogg",
     'naofumi?':"soundboards/lost 1 gun 1 bullet.lost soundboards.ogg",
-    'lost1':"soundboards/lost 1 gun 1 bullet.lost soundboards.ogg",
     'lost 1':"soundboards/lost 1 gun 1 bullet.lost soundboards.ogg",
     'imma let you finish':"soundboards/immaletyoufinish.mp3",
     'doobie scoot canoe':"soundboards/doobie scoot canoe.mp3",
@@ -2642,7 +2622,6 @@ soundboard_mapping = {
     'allstate 2':"soundboards/AllState (2).mp3",
     'allstate3':"soundboards/AllState (3).mp3",
     'allstate 3':"soundboards/AllState (3).mp3",
-    'faaaa':"soundboards/faaah.mp3",
     'i am the walrus':"soundboards/iamthewalrus.mp3"
 
 
@@ -2673,12 +2652,6 @@ soundboard_mapping = {
 }
 
 
-# Flag to track if the "not connected" message has been sent
-not_connected_message_sent = False
-
-# Flag to indicate if the bot is ready to play sounds
-voice_ready = False
-
 @bot.event
 async def on_ready():
     global voice_ready
@@ -2687,7 +2660,7 @@ async def on_ready():
     # Use fetch_channel because get_channel is often empty on startup
     try:
         channel = await bot.fetch_channel(VOICE_CHANNEL_ID)
-    except Exception as e:
+    except (discord.DiscordException, OSError) as e:
         print(f'Could not find voice channel: {e}')
         return
 
@@ -2701,7 +2674,7 @@ async def on_ready():
                     print(f'Connected to voice channel: {channel.name}')
                 
                 voice_ready = True
-            except Exception as e:
+            except (discord.DiscordException, OSError) as e:
                 print(f'Error connecting to voice: {e}. Retrying in {retry_delay}s...')
                 await asyncio.sleep(retry_delay)
                 retry_delay = min(retry_delay * 2, 60)
@@ -2710,7 +2683,7 @@ async def on_ready():
 
 @bot.event
 async def on_message(message):
-    global not_connected_message_sent, voice_ready
+    global not_connected_message_sent
 
     # Ignore bot's own messages
     if message.author == bot.user:
@@ -2739,8 +2712,9 @@ async def on_message(message):
                         voice_client.play(source, after=lambda e: print(f'Finished playing: {e}') if e else None)
                     else:
                         await message.channel.send("Wait for the current sound to finish!")
-                except Exception as e:
+                except (discord.ClientException, OSError) as e:
                     print(f'Error playing sound: {e}')
+                    await message.channel.send("Error playing that sound file.")
             else:
                 await message.channel.send("I'm not in your voice channel!")
         else:
