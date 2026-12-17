@@ -1,5 +1,7 @@
 # Discord Soundboard Bot — Software Testing & QA Portfolio
 
+#YouTube Walkthrough: https://youtu.be/OtIlaY4xbHQ
+
 ## Application Overview
 `soundBot.py` is a Python-based Discord voice-channel soundboard bot built with `discord.py` and `FFmpeg`. When a user sends a text trigger phrase in a Discord channel, the bot validates that the user is connected to the bot's active voice channel and plays the corresponding local audio clip (`.mp3`, `.wav`, `.ogg`, `.m4a`, `.wma`).
 
