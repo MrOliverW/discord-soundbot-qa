@@ -114,14 +114,14 @@ async def test_wb06_on_message_ffmpeg_error_caught_and_notifies_user():
 
     msg = MagicMock(content="yes")
     msg.author = MagicMock()
-    msg.author.voice = MagiccMock(channel=channel)
+    msg.author.voice = MagicMock(channel=channel)
     msg.channel = MagicMock(send=AsyncMock())
 
     soundBot.voice_ready = True
 
     with (
         patch.object(type(soundBot.bot), "voice_clients", new_callable=PropertyMock, return_value=[voice_client]),
-        patch("discord.FFrmpegPCMAudio", side_effect=OSError("ffmpeg executable not found")),
+        patch("discord.FFmpegPCMAudio", side_effect=OSError("ffmpeg executable not found")),
     ):
         await soundBot.on_message(msg)
 
