@@ -2704,14 +2704,19 @@ async def on_message(message):
 
             if user_voice_channel == voice_client.channel:
                 try:
-                    # Added options to prevent common FFmpeg hanging issues
-                    ffmpeg_options = {'options': '-vn'}
-                    source = discord.PCMVolumeTransformer(discord.FFmpegPCMAudio(sound_file_path, **ffmpeg_options))
-                    
+                    ffmpeg_options = {"options": "-vn"}
+                    source = discord.PCMVolumeTransformer(
+                        discord.FFmpegPCMAudio(sound_file_path, **ffmpeg_options)
+                    )
+
                     if not voice_client.is_playing():
-                        voice_client.play(source, after=lambda e: print(f'Finished playing: {e}') if e else None)
+                        voice_client.play(
+                            source,
+                            after=lambda e: print(f"Finished playing. Error: {e}")
+                        )
                     else:
                         await message.channel.send("Wait for the current sound to finish!")
+
                 except (discord.ClientException, OSError) as e:
                     print(f'Error playing sound: {e}')
                     await message.channel.send("Error playing that sound file.")
