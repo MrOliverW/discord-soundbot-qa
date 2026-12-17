@@ -14,5 +14,18 @@
 2. **Phrase Lookup & Validation (`soundboard_mapping`):** Case-insensitive matching of incoming Discord message content against mapped audio file paths.
 3. **Voice State & Playback Guardrails (`on_message`):** Ignoring bot self-messages, verifying sender voice-channel presence, checking bot readiness (`voice_ready`), enforcing same-channel membership, and preventing overlapping audio playback (`voice_client.is_playing()`).
 
-## Solo Project Note
-Completed individually with explicit instructor approval. Feature branches and Pull Requests are used throughout this repository to maintain a clean, auditable change history across test planning, static analysis, test automation, and defect remediation.
+## Quickstart & Running Tests
+
+```bash
+# 1. Create and activate virtual environment
+python -m venv .venv
+.venv\Scripts\Activate.ps1  # Windows PowerShell
+
+# 2. Install dependencies
+pip install -r requirements.txt
+
+# 3. Run static analysis
+ruff check soundBot.py
+
+# 4. Run automated test suite with statement & branch coverage
+pytest -v --cov=soundBot --cov-branch --cov-report=term-missing
